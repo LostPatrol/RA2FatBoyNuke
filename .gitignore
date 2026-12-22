@@ -1,0 +1,10 @@
+/Build/
+/Audio/.venv/
+/Audio/tracks/
+__pycache__/
+*.reapeaks
+*.rpp-bak
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
